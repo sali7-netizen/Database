@@ -24,22 +24,22 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // ربط العناصر
+
         editTextName = findViewById(R.id.editTextStudentName);
         editTextEmail = findViewById(R.id.editTextStudentEmail);
         buttonAdd = findViewById(R.id.buttonAddStudent);
         recyclerView = findViewById(R.id.recyclerViewStudents);
 
-        // إعداد RecyclerView
+
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
 
-        // فتح قاعدة البيانات
+
         db = AppDatabase.getInstance(this);
 
-        // تحميل الطلاب من القاعدة
+
         loadStudents();
 
-        // زر الإضافة
+
         buttonAdd.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {

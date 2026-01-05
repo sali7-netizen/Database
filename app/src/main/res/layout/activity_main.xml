@@ -5,28 +5,28 @@
     android:layout_height="match_parent"
     android:padding="16dp">
 
-    <!-- EditText لإدخال اسم الطالب -->
+
     <EditText
         android:id="@+id/editTextStudentName"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Student Name" />
 
-    <!-- EditText لإدخال بريد الطالب -->
+
     <EditText
         android:id="@+id/editTextStudentEmail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Student Email" />
 
-    <!-- زر لإضافة الطالب -->
+
     <Button
         android:id="@+id/buttonAddStudent"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Add Student" />
 
-    <!-- RecyclerView لعرض الطلاب -->
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerViewStudents"
         android:layout_width="match_parent"
